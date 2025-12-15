@@ -1,0 +1,373 @@
+/* GLOBAL */
+body{
+    background-color: rgba(253, 244, 244, 0.3);
+    font-family: 'Montserrat', Arial, sans-serif;
+    margin: 0;
+}
+
+/* NAVBAR */
+.sticky{
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    background-color: rgb(253, 249, 249);
+}
+
+.main-nav{
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    list-style: none;
+    padding: 20px;
+    margin: 0;
+}
+
+.main-nav li a{
+    text-decoration: none;
+    color: #000;
+    font-weight: bold;
+}
+
+.main-nav li a:hover,
+.main-nav li a.active{
+    color: rgb(254, 175, 210);
+}
+
+/* HOME */
+.wrapper{
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    text-align: center;
+}
+
+.column{
+    flex: 1;
+}
+
+.center{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+}
+
+.header-img{
+    border-radius: 50%;
+    max-width: 200px;
+    max-height: 200px;
+    object-fit: cover;
+}
+
+.large{
+    font-weight: bold;
+    font-family: 'Oswald', Arial, sans-serif;
+    font-size: 2.5rem;
+    letter-spacing: 2px;
+    margin: 0;
+}
+
+.medium-spacing-halfsize{
+    font-size: 1.2rem;
+    margin: 0;
+}
+
+.button-outline{
+    padding: 10px 22px;
+    border: 2px solid rgb(254, 175, 210);
+    color: rgb(254, 175, 210);
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+}
+
+.button-outline:hover{
+    background-color: rgb(254, 175, 210);
+    color: #fff;
+}
+
+/* ABOUT PAGE ONLY */
+.about-section{
+    padding: 60px 20px;
+}
+
+.about-container{
+    max-width: 1000px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 50px;
+    align-items: center;
+}
+
+.about-image img{
+    max-width: 280px;
+    border-radius: 50%;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+}
+
+.about-content h1{
+    font-size: 2.6rem;
+}
+
+.about-content h3{
+    color: #777;
+    margin-bottom: 20px;
+}
+
+.about-content p{
+    line-height: 1.8;
+}
+
+.about-quote{
+    font-style: italic;
+    font-weight: bold;
+    color: rgb(254, 175, 210);
+}
+
+/* FOOTER */
+footer{
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+
+    text-align: center;
+    padding: 15px 0;
+
+    background-color: rgb(229, 74, 144); /* matches portfolio pink */
+    color: #fff;
+    font-size: 14px;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 800px){
+    .wrapper{
+        flex-direction: column;
+    }
+
+    .about-container{
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+}
+/* ===================== */
+/* SKILLS PAGE */
+/* ===================== */
+
+.w-900{
+    max-width: 900px;
+    margin: auto;
+}
+
+.padding{
+    padding: 40px 20px;
+}
+
+.main-title-large{
+    font-size: 2.4rem;
+    margin-bottom: 40px;
+}
+
+.main-title{
+    font-size: 1.5rem;
+    margin-bottom: 20px;
+}
+
+.grid-system-2{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 50px;
+}
+
+.no-bullet-list{
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.skills li{
+    margin-bottom: 25px;
+}
+
+.skills p{
+    margin: 0 0 8px 0;
+    font-weight: bold;
+}
+
+/* PROGRESS BAR */
+.progress-bar{
+    width: 100%;
+    height: 10px;
+    background-color: #eee;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar span{
+    display: block;
+    height: 100%;
+    border-radius: 20px;
+    background: linear-gradient(
+        90deg,
+        rgb(254, 175, 210),
+        rgb(255, 142, 134)
+    );
+}
+
+/* TECH SKILL LEVELS */
+.html{ width: 85%; }
+.css{ width: 80%; }
+.javascript{ width: 65%; }
+.php{ width: 75%; }
+
+/* SOFT SKILL LEVELS */
+.comm-adapt{ width: 90%; }
+.team-player{ width: 85%; }
+.problem-solving{ width: 80%; }
+.open-minded{ width: 88%; }
+
+/* RESPONSIVE */
+@media (max-width: 800px){
+    .grid-system-2{
+        grid-template-columns: 1fr;
+    }
+
+    .main-title-large{
+        text-align: center;
+    }
+}
+/* ===================== */
+/* SKILLS – CARD DESIGN */
+/* ===================== */
+
+.skills-section{
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.skills-card-container{
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.skill-card{
+    background-color: #fff;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.skill-card:hover{
+    transform: translateY(-8px);
+    box-shadow: 0 25px 50px rgba(0,0,0,0.12);
+}
+
+.skill-card h3{
+    font-size: 1.6rem;
+    margin-bottom: 25px;
+    color: #333;
+}
+
+.skill-item{
+    margin-bottom: 20px;
+}
+
+.skill-item span{
+    font-weight: bold;
+    display: block;
+    margin-bottom: 8px;
+}
+
+/* PROGRESS BAR */
+.progress-bar{
+    width: 100%;
+    height: 10px;
+    background-color: #eee;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-bar span{
+    display: block;
+    height: 100%;
+    border-radius: 20px;
+    background: linear-gradient(
+        90deg,
+        rgb(254, 175, 210),
+        rgb(255, 142, 134)
+    );
+}
+
+/* SKILL LEVELS */
+.html{ width: 85%; }
+.css{ width: 80%; }
+.javascript{ width: 65%; }
+.python{ width: 75%; }
+
+.comm-adapt{ width: 90%; }
+.team-player{ width: 85%; }
+.problem-solving{ width: 80%; }
+.open-minded{ width: 88%; }
+
+/* RESPONSIVE */
+@media (max-width: 900px){
+    .skills-card-container{
+        grid-template-columns: 1fr;
+    }
+}
+/* ===================== */
+/* PROJECTS – CARD DESIGN */
+/* ===================== */
+
+.projects-section{
+    max-width: 1100px;
+    margin: auto;
+    padding: 60px 20px;
+}
+
+.projects-grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 35px;
+}
+
+.project-card{
+    background-color: #f4cce1;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+    min-height: 230px;   /* 👈 makes all cards same shape */
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+
+.project-card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 25px 55px rgba(0,0,0,0.12);
+}
+
+.project-card h3{
+    font-size: 1.4rem;
+    margin-bottom: 15px;
+    color: #333;
+}
+
+.project-card p{
+    line-height: 1.7;
+    color: #555;
+}

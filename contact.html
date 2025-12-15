@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact — Sagara Santhosh</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="sticky">
+        <label for="drop" class="toggle" id="main-toggle">
+            <span class="nav-icon"></span>
+        </label>
+        <input type="checkbox" id="drop">
+        <ul class="main-nav">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="projects.html">Projects</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- Contact Form -->
+    <section class="w-900 padding">
+        <h2 class="main-title-large center">Contact Me</h2>
+        <form class="padding" action="#" onsubmit="alert('Thanks — form demo only'); return false;">
+            <label>Name</label>
+            <input type="text" name="name" required style="width:100%;padding:10px;margin-bottom:10px;">
+            <label>Email</label>
+            <input type="email" name="email" required style="width:100%;padding:10px;margin-bottom:10px;">
+            <label>Message</label>
+            <textarea name="message" rows="5" required style="width:100%;padding:10px;margin-bottom:10px;"></textarea>
+            <button class="button-outline" type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <footer>© 2025 Sagara Santhosh. All rights reserved.</footer>
+</body>
+</html>
